@@ -1,5 +1,10 @@
 # Wortschatz Daily — Local-first German Reader
 
+> **Merged into [Wortschatz](https://github.com/robinmarks45-eng/wortschatz) (Dec 2026).** Its Myanmar meanings and example
+> translations now feed Wortschatz's Myanmar layer (`data/my.json`), and Wortschatz → Settings → *Import Daily backup*
+> copies Known/Studied/Weak marks and notes from this app's JSON backup. This app stays online so the backup can still be
+> exported; no new days are planned here.
+
 **App:** https://robinmarks45-eng.github.io/wortschatz-daily/
 
 Independent app from https://github.com/robinmarks45-eng/wortschatz (original unchanged).
